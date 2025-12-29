@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lora", serif;
+    
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    padding: 0 100px;
+    color: white;
+    background-color: black;
+    height: 100px;
+}
+
+.navegacao ul {
+    text-decoration: none;
+    text-decoration-line: none;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    font-size: 20px;
+    
+}
+
+.navegacao a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.navegacao img {
+    width: 90px;
+    height: auto;
+}
+
+nav a:hover {
+    color: gray;
+    text-decoration: underline;
+}
+
+.principal img {
+    width: 100%;
+    height: auto;
+    background-size: cover;
+    
+}
+
+#home {
+    padding: 40px;
+    font-size: 60px;
+    justify-content: center; 
+    background-image: linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.77)), url(imagens/fundo-barbearia.jpg);
+    background-size: cover;
+    height: 700px;
+    color: white;
+}
+
+#home p {
+    margin-top: 150px;
+    margin-left: 70px;
+    font-size: 45px;
+    font-weight: bold;
+    
+}
+
+.btn { 
+    padding: 20px 30px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 15px;
+    margin-left: 70px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background:rgb(1, 90, 1);
+}
+
+#sobre {
+    padding: 50px;
+    font-size: 30px;
+    text-align: justify;
+    background-color: rgba(0, 128, 0, 0.782);
+    color: white;
+}
+
+#sobre h2 {
+    text-align: center;
+    padding: 20px;
+}
+
+#sobre img {
+    width: 400px;
+    height: auto;
+    display: flex;
+    margin: 20px auto;
+
+}
+#servicos {
+    padding: 50px;
+    font-size: 20px;
+    text-align: justify;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    
+}
+
+#servicos ul {
+    list-style-type: none;
+    margin-left: 10px;
+    padding: 10px;
+    
+    
+}   
+
+#servicos ul li {
+    margin: 10px 0;
+    padding: 5px 0;
+}
+
+#servicos h2 {
+    text-align: center;
+    padding: 20px;
+}
+
+#contato {
+    padding: 10px;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: lightgrey;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: gray;
+    color: white;
+    font-size: 14px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navegacao {
+        display: flex;  
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .navegacao img {
+        width: 110px;
+    }
+
+    .navegacao ul {
+        display: flex;
+        gap: 30px;
+        font-size: 15px;
+    }
+
+    /* HOME */
+    #home {
+        height: auto;
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    #home p {
+        margin: 0;
+        margin-top: 80px;
+        font-size: 28px;
+    }
+
+    .btn {
+        margin: 20px auto;
+        display: block;
+        font-size: 18px;
+        padding: 15px 25px;
+        width: 200px;
+    }
+
+    /* SOBRE */
+    #sobre {
+        padding: 55px 20px;
+        font-size: 18px;
+        text-align: left;
+    }
+
+    #sobre h2 {
+        font-size: 24px;
+    }
+
+    /* SERVIÇOS */
+    #servicos {
+        padding: 30px 20px;
+        font-size: 18px;
+    }
+
+    #servicos h2 {
+        font-size: 24px;
+    }
+
+    /* CONTATO */
+    #contato {
+        padding: 10px;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+        font-size: 12px;
+        padding: 15px;
+    }
+}
